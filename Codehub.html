@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hu" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeHub – Programozási nyelvek</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'codehub-blue': {
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-codehub-blue-100 to-codehub-blue-200 min-h-screen text-gray-800">
+
+  <header class="bg-codehub-blue-900 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+
+        <div class="flex items-center gap-3">
+          <img 
+            src="Code.jpg" 
+            alt="CodeHub logo" 
+            class="h-10 w-10 rounded-lg object-cover"
+          >
+          <span class="text-xl md:text-2xl font-bold tracking-tight">CodeHub</span>
+        </div>
+
+        <nav class="flex items-center gap-2 sm:gap-4 md:gap-6">
+          <a href="#python" class="group flex flex-col items-center px-3 py-2 rounded-xl transition-all hover:bg-codehub-blue-700 hover:shadow-md">
+            <img src="Python.png" alt="Python" class="h-9 w-9 rounded-md group-hover:scale-110 transition-transform">
+            <span class="text-xs mt-1 font-medium">Python</span>
+          </a>
+          <a href="#javascript" class="group flex flex-col items-center px-3 py-2 rounded-xl transition-all hover:bg-codehub-blue-700 hover:shadow-md">
+            <img src="JavaScript-logo.png" alt="JavaScript" class="h-9 w-9 rounded-md group-hover:scale-110 transition-transform">
+            <span class="text-xs mt-1 font-medium">JavaScript</span>
+          </a>
+          <a href="#java" class="group flex flex-col items-center px-3 py-2 rounded-xl transition-all hover:bg-codehub-blue-700 hover:shadow-md">
+            <img src="Java.png" alt="Java" class="h-9 w-9 rounded-md group-hover:scale-110 transition-transform">
+            <span class="text-xs mt-1 font-medium">Java</span>
+          </a>
+          <a href="#csharp" class="group flex flex-col items-center px-3 py-2 rounded-xl transition-all hover:bg-codehub-blue-700 hover:shadow-md">
+            <img src="Csharp.png" alt="C#" class="h-9 w-9 rounded-md group-hover:scale-110 transition-transform">
+            <span class="text-xs mt-1 font-medium">C#</span>
+          </a>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+
+    <section class="text-center mb-12 md:mb-16">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-codehub-blue-900 tracking-tight">
+        Programozási nyelvek
+      </h1>
+    </section>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+
+      <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 border border-codehub-blue-200 hover:border-codehub-blue-500">
+        <div class="relative">
+          <img 
+            src="Python.png" 
+            alt="Python" 
+            class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <h2 class="absolute bottom-4 left-4 text-white text-2xl font-bold drop-shadow-md">
+            Python
+          </h2>
+        </div>
+        <div class="p-6">
+
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 border border-codehub-blue-200 hover:border-codehub-blue-500">
+        <div class="relative">
+          <img 
+            src="JavaScript-logo.png" 
+            alt="JavaScript" 
+            class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <h2 class="absolute bottom-4 left-4 text-white text-2xl font-bold drop-shadow-md">
+            JavaScript
+          </h2>
+        </div>
+        <div class="p-6">
+   
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 border border-codehub-blue-200 hover:border-codehub-blue-500">
+        <div class="relative">
+          <img 
+            src="Java.png" 
+            alt="Java" 
+            class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <h2 class="absolute bottom-4 left-4 text-white text-2xl font-bold drop-shadow-md">
+            Java
+          </h2>
+        </div>
+        <div class="p-6">
+     
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 border border-codehub-blue-200 hover:border-codehub-blue-500">
+        <div class="relative">
+          <img 
+            src="Csharp.png" 
+            alt="C#" 
+            class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <h2 class="absolute bottom-4 left-4 text-white text-2xl font-bold drop-shadow-md">
+            C#
+          </h2>
+        </div>
+        <div class="p-6">
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="bg-codehub-blue-900 text-white/80 text-center py-6 mt-12">
+    <p>CodeHub © 2026 – Programozási nyelvek bemutatása</p>
+  </footer>
+
+</body>
+</html>
